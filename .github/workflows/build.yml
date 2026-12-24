@@ -1,0 +1,38 @@
+name: Build Sakinah
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Xcode project
+        run: |
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Build for iPhone
+        run: |
+          xcodebuild -project Sakinah.xcodeproj -scheme Sakinah -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+      - name: Package and check IPA
+        run: |
+          set -eu
+          app=Payload/Sakinah.app
+          mkdir Payload
+          ditto build/Build/Products/Release-iphoneos/Sakinah.app "$app"
+          plutil -lint "$app/Info.plist"
+          test "$(plutil -extract CFBundleSupportedPlatforms.0 raw "$app/Info.plist")" = iPhoneOS
+          test -x "$app/Sakinah"
+          lipo -verify_arch arm64 "$app/Sakinah"
+          test ! -d "$app/_CodeSignature"
+          ditto -c -k --norsrc --keepParent Payload Sakinah.ipa
+          unzip -tq Sakinah.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sakinah-iPhone
+          path: Sakinah.ipa
+          if-no-files-found: error
+          retention-days: 7
