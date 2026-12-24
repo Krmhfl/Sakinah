@@ -1,0 +1,4 @@
+App/Library/Arabic.txt -text
+App/Library/English.txt -text
+*.m4a binary
+*.png binary

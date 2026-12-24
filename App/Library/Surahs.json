@@ -1,0 +1,686 @@
+[
+  {
+    "id": 1,
+    "name": "Al-Faatiha",
+    "arabic": "الفاتحة",
+    "count": 7
+  },
+  {
+    "id": 2,
+    "name": "Al-Baqara",
+    "arabic": "البقرة",
+    "count": 286
+  },
+  {
+    "id": 3,
+    "name": "Aal-i-Imraan",
+    "arabic": "آل عمران",
+    "count": 200
+  },
+  {
+    "id": 4,
+    "name": "An-Nisaa",
+    "arabic": "النساء",
+    "count": 176
+  },
+  {
+    "id": 5,
+    "name": "Al-Maaida",
+    "arabic": "المائدة",
+    "count": 120
+  },
+  {
+    "id": 6,
+    "name": "Al-An'aam",
+    "arabic": "الأنعام",
+    "count": 165
+  },
+  {
+    "id": 7,
+    "name": "Al-A'raaf",
+    "arabic": "الأعراف",
+    "count": 206
+  },
+  {
+    "id": 8,
+    "name": "Al-Anfaal",
+    "arabic": "الأنفال",
+    "count": 75
+  },
+  {
+    "id": 9,
+    "name": "At-Tawba",
+    "arabic": "التوبة",
+    "count": 129
+  },
+  {
+    "id": 10,
+    "name": "Yunus",
+    "arabic": "يونس",
+    "count": 109
+  },
+  {
+    "id": 11,
+    "name": "Hud",
+    "arabic": "هود",
+    "count": 123
+  },
+  {
+    "id": 12,
+    "name": "Yusuf",
+    "arabic": "يوسف",
+    "count": 111
+  },
+  {
+    "id": 13,
+    "name": "Ar-Ra'd",
+    "arabic": "الرعد",
+    "count": 43
+  },
+  {
+    "id": 14,
+    "name": "Ibrahim",
+    "arabic": "ابراهيم",
+    "count": 52
+  },
+  {
+    "id": 15,
+    "name": "Al-Hijr",
+    "arabic": "الحجر",
+    "count": 99
+  },
+  {
+    "id": 16,
+    "name": "An-Nahl",
+    "arabic": "النحل",
+    "count": 128
+  },
+  {
+    "id": 17,
+    "name": "Al-Israa",
+    "arabic": "الإسراء",
+    "count": 111
+  },
+  {
+    "id": 18,
+    "name": "Al-Kahf",
+    "arabic": "الكهف",
+    "count": 110
+  },
+  {
+    "id": 19,
+    "name": "Maryam",
+    "arabic": "مريم",
+    "count": 98
+  },
+  {
+    "id": 20,
+    "name": "Taa-Haa",
+    "arabic": "طه",
+    "count": 135
+  },
+  {
+    "id": 21,
+    "name": "Al-Anbiyaa",
+    "arabic": "الأنبياء",
+    "count": 112
+  },
+  {
+    "id": 22,
+    "name": "Al-Hajj",
+    "arabic": "الحج",
+    "count": 78
+  },
+  {
+    "id": 23,
+    "name": "Al-Muminoon",
+    "arabic": "المؤمنون",
+    "count": 118
+  },
+  {
+    "id": 24,
+    "name": "An-Noor",
+    "arabic": "النور",
+    "count": 64
+  },
+  {
+    "id": 25,
+    "name": "Al-Furqaan",
+    "arabic": "الفرقان",
+    "count": 77
+  },
+  {
+    "id": 26,
+    "name": "Ash-Shu'araa",
+    "arabic": "الشعراء",
+    "count": 227
+  },
+  {
+    "id": 27,
+    "name": "An-Naml",
+    "arabic": "النمل",
+    "count": 93
+  },
+  {
+    "id": 28,
+    "name": "Al-Qasas",
+    "arabic": "القصص",
+    "count": 88
+  },
+  {
+    "id": 29,
+    "name": "Al-Ankaboot",
+    "arabic": "العنكبوت",
+    "count": 69
+  },
+  {
+    "id": 30,
+    "name": "Ar-Room",
+    "arabic": "الروم",
+    "count": 60
+  },
+  {
+    "id": 31,
+    "name": "Luqman",
+    "arabic": "لقمان",
+    "count": 34
+  },
+  {
+    "id": 32,
+    "name": "As-Sajda",
+    "arabic": "السجدة",
+    "count": 30
+  },
+  {
+    "id": 33,
+    "name": "Al-Ahzaab",
+    "arabic": "الأحزاب",
+    "count": 73
+  },
+  {
+    "id": 34,
+    "name": "Saba",
+    "arabic": "سبإ",
+    "count": 54
+  },
+  {
+    "id": 35,
+    "name": "Faatir",
+    "arabic": "فاطر",
+    "count": 45
+  },
+  {
+    "id": 36,
+    "name": "Yaseen",
+    "arabic": "يس",
+    "count": 83
+  },
+  {
+    "id": 37,
+    "name": "As-Saaffaat",
+    "arabic": "الصافات",
+    "count": 182
+  },
+  {
+    "id": 38,
+    "name": "Saad",
+    "arabic": "ص",
+    "count": 88
+  },
+  {
+    "id": 39,
+    "name": "Az-Zumar",
+    "arabic": "الزمر",
+    "count": 75
+  },
+  {
+    "id": 40,
+    "name": "Al-Ghaafir",
+    "arabic": "غافر",
+    "count": 85
+  },
+  {
+    "id": 41,
+    "name": "Fussilat",
+    "arabic": "فصلت",
+    "count": 54
+  },
+  {
+    "id": 42,
+    "name": "Ash-Shura",
+    "arabic": "الشورى",
+    "count": 53
+  },
+  {
+    "id": 43,
+    "name": "Az-Zukhruf",
+    "arabic": "الزخرف",
+    "count": 89
+  },
+  {
+    "id": 44,
+    "name": "Ad-Dukhaan",
+    "arabic": "الدخان",
+    "count": 59
+  },
+  {
+    "id": 45,
+    "name": "Al-Jaathiya",
+    "arabic": "الجاثية",
+    "count": 37
+  },
+  {
+    "id": 46,
+    "name": "Al-Ahqaf",
+    "arabic": "الأحقاف",
+    "count": 35
+  },
+  {
+    "id": 47,
+    "name": "Muhammad",
+    "arabic": "محمد",
+    "count": 38
+  },
+  {
+    "id": 48,
+    "name": "Al-Fath",
+    "arabic": "الفتح",
+    "count": 29
+  },
+  {
+    "id": 49,
+    "name": "Al-Hujuraat",
+    "arabic": "الحجرات",
+    "count": 18
+  },
+  {
+    "id": 50,
+    "name": "Qaaf",
+    "arabic": "ق",
+    "count": 45
+  },
+  {
+    "id": 51,
+    "name": "Adh-Dhaariyat",
+    "arabic": "الذاريات",
+    "count": 60
+  },
+  {
+    "id": 52,
+    "name": "At-Tur",
+    "arabic": "الطور",
+    "count": 49
+  },
+  {
+    "id": 53,
+    "name": "An-Najm",
+    "arabic": "النجم",
+    "count": 62
+  },
+  {
+    "id": 54,
+    "name": "Al-Qamar",
+    "arabic": "القمر",
+    "count": 55
+  },
+  {
+    "id": 55,
+    "name": "Ar-Rahmaan",
+    "arabic": "الرحمن",
+    "count": 78
+  },
+  {
+    "id": 56,
+    "name": "Al-Waaqia",
+    "arabic": "الواقعة",
+    "count": 96
+  },
+  {
+    "id": 57,
+    "name": "Al-Hadid",
+    "arabic": "الحديد",
+    "count": 29
+  },
+  {
+    "id": 58,
+    "name": "Al-Mujaadila",
+    "arabic": "المجادلة",
+    "count": 22
+  },
+  {
+    "id": 59,
+    "name": "Al-Hashr",
+    "arabic": "الحشر",
+    "count": 24
+  },
+  {
+    "id": 60,
+    "name": "Al-Mumtahana",
+    "arabic": "الممتحنة",
+    "count": 13
+  },
+  {
+    "id": 61,
+    "name": "As-Saff",
+    "arabic": "الصف",
+    "count": 14
+  },
+  {
+    "id": 62,
+    "name": "Al-Jumu'a",
+    "arabic": "الجمعة",
+    "count": 11
+  },
+  {
+    "id": 63,
+    "name": "Al-Munaafiqoon",
+    "arabic": "المنافقون",
+    "count": 11
+  },
+  {
+    "id": 64,
+    "name": "At-Taghaabun",
+    "arabic": "التغابن",
+    "count": 18
+  },
+  {
+    "id": 65,
+    "name": "At-Talaaq",
+    "arabic": "الطلاق",
+    "count": 12
+  },
+  {
+    "id": 66,
+    "name": "At-Tahrim",
+    "arabic": "التحريم",
+    "count": 12
+  },
+  {
+    "id": 67,
+    "name": "Al-Mulk",
+    "arabic": "الملك",
+    "count": 30
+  },
+  {
+    "id": 68,
+    "name": "Al-Qalam",
+    "arabic": "القلم",
+    "count": 52
+  },
+  {
+    "id": 69,
+    "name": "Al-Haaqqa",
+    "arabic": "الحاقة",
+    "count": 52
+  },
+  {
+    "id": 70,
+    "name": "Al-Ma'aarij",
+    "arabic": "المعارج",
+    "count": 44
+  },
+  {
+    "id": 71,
+    "name": "Nooh",
+    "arabic": "نوح",
+    "count": 28
+  },
+  {
+    "id": 72,
+    "name": "Al-Jinn",
+    "arabic": "الجن",
+    "count": 28
+  },
+  {
+    "id": 73,
+    "name": "Al-Muzzammil",
+    "arabic": "المزمل",
+    "count": 20
+  },
+  {
+    "id": 74,
+    "name": "Al-Muddaththir",
+    "arabic": "المدثر",
+    "count": 56
+  },
+  {
+    "id": 75,
+    "name": "Al-Qiyaama",
+    "arabic": "القيامة",
+    "count": 40
+  },
+  {
+    "id": 76,
+    "name": "Al-Insaan",
+    "arabic": "الانسان",
+    "count": 31
+  },
+  {
+    "id": 77,
+    "name": "Al-Mursalaat",
+    "arabic": "المرسلات",
+    "count": 50
+  },
+  {
+    "id": 78,
+    "name": "An-Naba",
+    "arabic": "النبإ",
+    "count": 40
+  },
+  {
+    "id": 79,
+    "name": "An-Naazi'aat",
+    "arabic": "النازعات",
+    "count": 46
+  },
+  {
+    "id": 80,
+    "name": "Abasa",
+    "arabic": "عبس",
+    "count": 42
+  },
+  {
+    "id": 81,
+    "name": "At-Takwir",
+    "arabic": "التكوير",
+    "count": 29
+  },
+  {
+    "id": 82,
+    "name": "Al-Infitaar",
+    "arabic": "الإنفطار",
+    "count": 19
+  },
+  {
+    "id": 83,
+    "name": "Al-Mutaffifin",
+    "arabic": "المطففين",
+    "count": 36
+  },
+  {
+    "id": 84,
+    "name": "Al-Inshiqaaq",
+    "arabic": "الإنشقاق",
+    "count": 25
+  },
+  {
+    "id": 85,
+    "name": "Al-Burooj",
+    "arabic": "البروج",
+    "count": 22
+  },
+  {
+    "id": 86,
+    "name": "At-Taariq",
+    "arabic": "الطارق",
+    "count": 17
+  },
+  {
+    "id": 87,
+    "name": "Al-A'laa",
+    "arabic": "الأعلى",
+    "count": 19
+  },
+  {
+    "id": 88,
+    "name": "Al-Ghaashiya",
+    "arabic": "الغاشية",
+    "count": 26
+  },
+  {
+    "id": 89,
+    "name": "Al-Fajr",
+    "arabic": "الفجر",
+    "count": 30
+  },
+  {
+    "id": 90,
+    "name": "Al-Balad",
+    "arabic": "البلد",
+    "count": 20
+  },
+  {
+    "id": 91,
+    "name": "Ash-Shams",
+    "arabic": "الشمس",
+    "count": 15
+  },
+  {
+    "id": 92,
+    "name": "Al-Lail",
+    "arabic": "الليل",
+    "count": 21
+  },
+  {
+    "id": 93,
+    "name": "Ad-Dhuhaa",
+    "arabic": "الضحى",
+    "count": 11
+  },
+  {
+    "id": 94,
+    "name": "Ash-Sharh",
+    "arabic": "الشرح",
+    "count": 8
+  },
+  {
+    "id": 95,
+    "name": "At-Tin",
+    "arabic": "التين",
+    "count": 8
+  },
+  {
+    "id": 96,
+    "name": "Al-Alaq",
+    "arabic": "العلق",
+    "count": 19
+  },
+  {
+    "id": 97,
+    "name": "Al-Qadr",
+    "arabic": "القدر",
+    "count": 5
+  },
+  {
+    "id": 98,
+    "name": "Al-Bayyina",
+    "arabic": "البينة",
+    "count": 8
+  },
+  {
+    "id": 99,
+    "name": "Az-Zalzala",
+    "arabic": "الزلزلة",
+    "count": 8
+  },
+  {
+    "id": 100,
+    "name": "Al-Aadiyaat",
+    "arabic": "العاديات",
+    "count": 11
+  },
+  {
+    "id": 101,
+    "name": "Al-Qaari'a",
+    "arabic": "القارعة",
+    "count": 11
+  },
+  {
+    "id": 102,
+    "name": "At-Takaathur",
+    "arabic": "التكاثر",
+    "count": 8
+  },
+  {
+    "id": 103,
+    "name": "Al-Asr",
+    "arabic": "العصر",
+    "count": 3
+  },
+  {
+    "id": 104,
+    "name": "Al-Humaza",
+    "arabic": "الهمزة",
+    "count": 9
+  },
+  {
+    "id": 105,
+    "name": "Al-Fil",
+    "arabic": "الفيل",
+    "count": 5
+  },
+  {
+    "id": 106,
+    "name": "Quraish",
+    "arabic": "قريش",
+    "count": 4
+  },
+  {
+    "id": 107,
+    "name": "Al-Maa'un",
+    "arabic": "الماعون",
+    "count": 7
+  },
+  {
+    "id": 108,
+    "name": "Al-Kawthar",
+    "arabic": "الكوثر",
+    "count": 3
+  },
+  {
+    "id": 109,
+    "name": "Al-Kaafiroon",
+    "arabic": "الكافرون",
+    "count": 6
+  },
+  {
+    "id": 110,
+    "name": "An-Nasr",
+    "arabic": "النصر",
+    "count": 3
+  },
+  {
+    "id": 111,
+    "name": "Al-Masad",
+    "arabic": "المسد",
+    "count": 5
+  },
+  {
+    "id": 112,
+    "name": "Al-Ikhlaas",
+    "arabic": "الإخلاص",
+    "count": 4
+  },
+  {
+    "id": 113,
+    "name": "Al-Falaq",
+    "arabic": "الفلق",
+    "count": 5
+  },
+  {
+    "id": 114,
+    "name": "An-Naas",
+    "arabic": "الناس",
+    "count": 6
+  }
+]
