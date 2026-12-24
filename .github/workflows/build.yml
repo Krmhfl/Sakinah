@@ -29,7 +29,11 @@ jobs:
           plutil -lint "$app/Info.plist"
           test "$(plutil -extract CFBundleSupportedPlatforms.0 raw "$app/Info.plist")" = iPhoneOS
           test -x "$app/Sakinah"
-          lipo -verify_arch arm64 "$app/Sakinah"
+          lipo "$app/Sakinah" -verify_arch arm64
+          test "$(plutil -extract UIBackgroundModes.0 raw "$app/Info.plist")" = audio
+          cmp App/Library/Arabic.txt "$app/Arabic.txt"
+          cmp App/Library/English.txt "$app/English.txt"
+          for loop in rain thunder waves fire wind birds; do test -s "$app/$loop.m4a"; done
           test ! -d "$app/_CodeSignature"
           ditto -c -k --norsrc --keepParent Payload Sakinah.ipa
           unzip -tq Sakinah.ipa
